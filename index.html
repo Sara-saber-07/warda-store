@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WARDA — Pure, Simple Egyptian Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Subtle Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary Egypt-wide shipping on orders over <span>500 EGP</span> &middot; Save <span>15%</span> on the Daily Routine Box
+  </div>
+
+  <!-- 1. Sticky Header / Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="WARDA Home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 3C9.5 6 8 8.5 8 11.5C8 14 9.8 16 12 16C14.2 16 16 14 16 11.5C16 8.5 14.5 6 12 3Z"/>
+          <path d="M12 16V21"/>
+          <path d="M12 19C9.5 19 7.5 17.5 6.5 15.5"/>
+          <path d="M12 19C14.5 19 16.5 17.5 17.5 15.5"/>
+          <path d="M5 10C6.5 10 8 11 8.5 12.5"/>
+          <path d="M19 10C17.5 10 16 11 15.5 12.5"/>
+        </svg>
+        WARDA
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#quiz">Skin Quiz</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="header-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" placeholder="Search skincare..." aria-label="Search products" />
+        </div>
+
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <path d="M6 6L5 3H2"></path>
+            <circle cx="9.5" cy="20" r="1.5"></circle>
+            <circle cx="17.5" cy="20" r="1.5"></circle>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <ul class="mobile-nav-links">
+        <li><a href="#shop" class="mobile-nav-link">Shop Collection</a></li>
+        <li><a href="#quiz" class="mobile-nav-link">Skin Quiz</a></li>
+        <li><a href="#reviews" class="mobile-nav-link">Reviews</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+      </ul>
+      <div class="catalog-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M21 21l-4.35-4.35"></path>
+        </svg>
+        <input type="search" id="mobileSearchInput" placeholder="Search skincare..." aria-label="Search products mobile" />
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag"><span class="hero-tag-dot"></span> Egyptian Botanical Luxury</span>
+          <h1 class="hero-title">Pure, Simple Skincare Crafted for Your <em>Natural Glow</em></h1>
+          <p class="hero-lead">Thoughtfully formulated in Cairo with botanical extracts and clinically proven actives. Minimalist daily rituals designed for Egypt’s climate and every skin type.</p>
+
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn--primary">Shop Collection</a>
+            <a href="#quiz" class="btn btn--outline">Take 30-Sec Skin Quiz</a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <div class="trust-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5-3 8-8 8-14a8 8 0 0 0-16 0c0 6 3 11 8 14z"></path><path d="M12 8v8"></path></svg>
+              </div>
+              <div class="trust-text">
+                <strong>100% Natural Extracts</strong>
+                <span>Clean botanicals</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+              </div>
+              <div class="trust-text">
+                <strong>Dermatologist Tested</strong>
+                <span>Gentle &amp; safe</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.2 2 7L12 16l-6.5 4.2 2-7L2 9h7z"></path></svg>
+              </div>
+              <div class="trust-text">
+                <strong>Direct-to-Consumer Fair Pricing</strong>
+                <span>Honest EGP value</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img src="images/hero.jpg" alt="WARDA luxury frosted glass skincare serum and moisturizer with pale rose petals on travertine stone" id="heroImg" />
+          </div>
+          <div class="hero-floating-card">
+            <div class="hero-floating-rating">4.9</div>
+            <p><strong>Loved Across Egypt</strong>Rated 4.9/5 by verified WARDA skincare lovers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Product Catalog & Interactive Filter Bar -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">The Collection</span>
+          <h2 class="section-title">Everyday Botanical Essentials</h2>
+          <p class="section-subtitle">Six purposeful formulas crafted to cleanse, brighten, hydrate, and protect without overwhelming your skin barrier.</p>
+        </div>
+
+        <div class="filter-toolbar" role="region" aria-label="Product filters">
+          <div class="filter-pills" id="skinFilterBar">
+            <button type="button" class="filter-pill active" data-filter="All">All</button>
+            <button type="button" class="filter-pill" data-filter="Oily">Oily</button>
+            <button type="button" class="filter-pill" data-filter="Dry">Dry</button>
+            <button type="button" class="filter-pill" data-filter="Sensitive">Sensitive</button>
+            <button type="button" class="filter-pill" data-filter="Combination">Combination</button>
+          </div>
+          <div class="filter-right">
+            <div class="catalog-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <input type="search" id="catalogSearchInput" placeholder="Filter by product name..." aria-label="Filter products by name" />
+            </div>
+            <span class="results-count" id="resultsCount">6 products</span>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive 3-Step Skin Quiz -->
+    <section class="section section--cream" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">30-Second Consultation</span>
+          <h2 class="section-title">Find Your Personalized WARDA Ritual</h2>
+          <p class="section-subtitle">Answer three quick questions and we’ll match you with the ideal formula or complete routine for your skin.</p>
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-steps">
+            <!-- Step 1 -->
+            <div class="quiz-group">
+              <div class="quiz-step-num">Step 01</div>
+              <h3>Your Skin Type</h3>
+              <div class="quiz-options" data-quiz-group="skinType">
+                <button type="button" class="quiz-option selected" data-value="Oily"><span class="quiz-radio"></span> Oily</button>
+                <button type="button" class="quiz-option" data-value="Dry"><span class="quiz-radio"></span> Dry</button>
+                <button type="button" class="quiz-option" data-value="Sensitive"><span class="quiz-radio"></span> Sensitive</button>
+                <button type="button" class="quiz-option" data-value="Combination"><span class="quiz-radio"></span> Combination</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="quiz-group">
+              <div class="quiz-step-num">Step 02</div>
+              <h3>Main Concern</h3>
+              <div class="quiz-options" data-quiz-group="concern">
+                <button type="button" class="quiz-option selected" data-value="Glow"><span class="quiz-radio"></span> Glow &amp; Radiance</button>
+                <button type="button" class="quiz-option" data-value="Hydration"><span class="quiz-radio"></span> Deep Hydration</button>
+                <button type="button" class="quiz-option" data-value="Oil Control"><span class="quiz-radio"></span> Oil Control &amp; Balance</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="quiz-group">
+              <div class="quiz-step-num">Step 03</div>
+              <h3>Routine Preference</h3>
+              <div class="quiz-options" data-quiz-group="preference">
+                <button type="button" class="quiz-option selected" data-value="Single Product"><span class="quiz-radio"></span> Single Product</button>
+                <button type="button" class="quiz-option" data-value="Full Bundle"><span class="quiz-radio"></span> Full Bundle (15% Off)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="quiz-footer">
+            <span class="quiz-hint">Tailored instantly to your skin profile &amp; Egyptian climate.</span>
+            <button type="button" class="btn btn--gold" id="seeRoutineBtn">See My Routine</button>
+          </div>
+
+          <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Customer Reviews Section (eWOM) -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Community Voices</span>
+          <h2 class="section-title">Real Glow, Real Reviews</h2>
+          <p class="section-subtitle">Honest feedback from verified WARDA customers across Cairo, Alexandria, and beyond.</p>
+        </div>
+
+        <div class="reviews-summary">
+          <div class="rating-big">
+            <div class="rating-score" id="avgRatingDisplay">4.9</div>
+            <div>
+              <div class="rating-stars-gold" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p style="font-size:0.88rem; margin-top:4px;"><strong id="reviewCountDisplay">128</strong> verified customer reviews</p>
+            </div>
+          </div>
+          <a href="#writeReviewForm" class="btn btn--outline btn--sm">Write a Review</a>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+
+        <div class="review-form-card" id="writeReviewForm">
+          <h3>Share Your Experience</h3>
+          <p style="font-size:0.9rem;">Tried a WARDA formula? Your review helps fellow skincare lovers choose with confidence.</p>
+
+          <form id="reviewForm" novalidate>
+            <div class="review-form-grid">
+              <div class="form-field">
+                <label for="revName">Your Name</label>
+                <input type="text" id="revName" class="form-input" placeholder="e.g., Hana M." required />
+              </div>
+
+              <div class="form-field">
+                <label for="revProduct">Product</label>
+                <select id="revProduct" class="form-input"></select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label>Your Rating</label>
+                <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Select rating">
+                  <button type="button" class="star-pick-btn active" data-star="1" aria-label="1 star">&#9733;</button>
+                  <button type="button" class="star-pick-btn active" data-star="2" aria-label="2 stars">&#9733;</button>
+                  <button type="button" class="star-pick-btn active" data-star="3" aria-label="3 stars">&#9733;</button>
+                  <button type="button" class="star-pick-btn active" data-star="4" aria-label="4 stars">&#9733;</button>
+                  <button type="button" class="star-pick-btn active" data-star="5" aria-label="5 stars">&#9733;</button>
+                </div>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="revText">Your Review</label>
+                <textarea id="revText" class="form-input" rows="3" placeholder="Tell us how your skin felt..." required></textarea>
+              </div>
+            </div>
+
+            <p id="reviewFormError" style="color:#B43B3B; font-size:0.84rem; margin-top:10px; display:none;"></p>
+
+            <div style="margin-top:16px;">
+              <button type="submit" class="btn btn--primary">Submit Review</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Permission Marketing (Newsletter Opt-in) -->
+    <section class="section section--blush" id="club">
+      <div class="container">
+        <div class="club-box">
+          <span class="eyebrow">The WARDA Club</span>
+          <h2 class="section-title">Join the WARDA Club &amp; Get 10% Off Your First Order</h2>
+          <p class="section-subtitle">Receive seasonal skincare rituals, early access to botanical drops, and your instant welcome gift code.</p>
+
+          <form class="club-form" id="newsletterForm" novalidate>
+            <div class="club-input-row">
+              <input type="email" id="clubEmail" placeholder="Enter your email address" aria-label="Email address" required />
+              <button type="submit" class="btn btn--gold">Unlock 10% Off</button>
+            </div>
+            <label class="consent-label">
+              <input type="checkbox" id="clubConsent" />
+              <span>I agree to receive exclusive offers from WARDA and know I can unsubscribe anytime</span>
+            </label>
+            <div class="club-feedback" id="clubFeedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion Section -->
+    <section class="section section--cream" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Questions &amp; Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know about our formulas, Egyptian delivery, and effortless daily routines.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How long does shipping take across Egypt?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                Orders within Greater Cairo and Giza arrive in 1–2 business days. Alexandria, Delta, and Upper Egypt deliveries arrive within 2–4 business days. Shipping is complimentary on orders above 500 EGP (50 EGP flat rate below 500 EGP).
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Are WARDA products safe for sensitive skin?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                Yes. Every WARDA formula is dermatologist tested, sulfate-free, paraben-free, and free from harsh synthetic dyes. For extra-reactive skin, we recommend starting with our Rose Water Gentle Cleanser and performing a quick 24-hour patch test behind the ear.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What is your 14-Day Return Policy?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                We stand behind every bottle. If a product arrives damaged or does not suit your skin, you may request an exchange or full refund within 14 days of delivery—simply reach out via our support chat or email with your order number.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How should I layer the WARDA Daily Routine?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content-inner">
+                Morning: Cleanse with your matched WARDA Cleanser, apply 3–4 drops of Vitamin C Glow Serum to damp skin, lock in hydration with Hyaluronic &amp; Aloe Moisturizer, and finish with Invisible Matte Sunscreen SPF 50. Evening: Cleanse and moisturize for calm overnight barrier repair.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand-logo" aria-label="WARDA Home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 3C9.5 6 8 8.5 8 11.5C8 14 9.8 16 12 16C14.2 16 16 14 16 11.5C16 8.5 14.5 6 12 3Z"/>
+              <path d="M12 16V21"/>
+              <path d="M12 19C9.5 19 7.5 17.5 6.5 15.5"/>
+              <path d="M12 19C14.5 19 16.5 17.5 17.5 15.5"/>
+            </svg>
+            WARDA
+          </a>
+          <p>Minimalist Egyptian skincare crafted with pure botanical extracts and honest direct-to-consumer pricing. Made with care in Cairo.</p>
+          <div class="social-row">
+            <a href="#club" class="social-btn" aria-label="WARDA on Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+            <a href="#club" class="social-btn" aria-label="WARDA on Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#club" class="social-btn" aria-label="WARDA on TikTok">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#shop">Shop All Products</a></li>
+            <li><a href="#quiz">30-Sec Skin Quiz</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#faq">Shipping &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Policies &amp; Preferences</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-legal="terms">Terms &amp; Conditions</button></li>
+            <li><button type="button" data-legal="unsubscribe">Unsubscribe (Opt-out)</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 WARDA Skincare Egypt. All rights reserved.</span>
+        <span>All prices in Egyptian Pounds (EGP) &middot; Cash on Delivery &amp; Card Accepted</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlay Backdrop -->
+  <div class="overlay-backdrop" id="overlayBackdrop"></div>
+
+  <!-- Product Details Modal -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close product details">&times;</button>
+      <div class="product-modal-grid" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- 6. Slide-Over Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <h3>Your Ritual Bag</h3>
+      <button type="button" class="modal-close" style="position:static;" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItemsList"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try WARDA10)" aria-label="Promo code" />
+        <button type="button" class="btn btn--outline btn--sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <div class="promo-msg" id="promoMsg"></div>
+      <div class="cart-summary-line">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">0 EGP</span>
+      </div>
+      <div class="cart-summary-line" id="cartDiscountRow" style="display:none; color:#2E6F40;">
+        <span>WARDA10 Discount (10%)</span>
+        <span id="cartDiscount">-0 EGP</span>
+      </div>
+      <div class="cart-summary-line">
+        <span>Shipping</span>
+        <span id="cartShipping">Free</span>
+      </div>
+      <div class="cart-summary-line total">
+        <span>Total</span>
+        <span id="cartTotal">0 EGP</span>
+      </div>
+      <button type="button" class="btn btn--primary btn--full" id="proceedCheckoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- One-Page Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-dialog" style="max-width:620px;">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close checkout">&times;</button>
+      <div class="checkout-body" id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <!-- Legal / Unsubscribe Modal -->
+  <div class="modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+    <div class="modal-dialog" style="max-width:560px;">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close policy dialog">&times;</button>
+      <div class="legal-body" id="legalBody"></div>
+    </div>
+  </div>
+
+  <!-- 9. Interactive Floating Support Widget (Mini Chatbot) -->
+  <button type="button" class="chat-fab" id="chatFab" aria-label="Open WARDA Skincare Concierge">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+  </button>
+
+  <div class="chat-window" id="chatWindow" role="dialog" aria-label="WARDA Concierge Chat">
+    <div class="chat-header">
+      <div class="chat-header-title">
+        <strong>WARDA Concierge</strong>
+        <span>Instant skincare &amp; order help</span>
+      </div>
+      <button type="button" id="closeChatBtn" style="color:#F7F3EE; font-size:1.4rem; line-height:1;" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-bubble bot">Ahlan! Welcome to WARDA. How can I help with your skincare routine or order today?</div>
+    </div>
+    <div class="chat-quick-replies">
+      <button type="button" class="quick-reply-btn" data-quick="Track Order">Track Order</button>
+      <button type="button" class="quick-reply-btn" data-quick="Best for Oily Skin?">Best for Oily Skin?</button>
+      <button type="button" class="quick-reply-btn" data-quick="Shipping & Returns">Shipping &amp; Returns</button>
+    </div>
+    <form class="chat-input-form" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Ask a question..." aria-label="Type your message" />
+      <button type="submit" class="btn btn--gold btn--sm" style="padding:7px 14px;">Send</button>
+    </form>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
